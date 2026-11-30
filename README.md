@@ -72,8 +72,8 @@ No se usan TensorFlow, PyTorch ni DEAP: tanto la regresión logística como la r
 1. Clonar el repositorio y entrar en la carpeta:
 
    ```bash
-   git clone https://github.com/nestorm1/C-digo.git
-   cd C-digo
+   git clone https://github.com/nestorm1/casa_apuestas_laliga.git
+   cd casa_apuestas_laliga
    ```
 
 2. Instalar las librerías con `pip install -r requirements.txt`.
